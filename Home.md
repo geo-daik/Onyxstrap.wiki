@@ -8,6 +8,8 @@ Welcome to the Onyxstrap wiki — help and documentation for Onyxstrap, an alter
 
 - **[Installing Onyxstrap](Installing-Onyxstrap)** — installing, updating, uninstalling, and what Onyxstrap changes on your PC
 - **[Account Manager](Account-Manager)** — saving accounts, switching, per-account FastFlags and presets, and how account switching works
+- **[Account Manager](Account-Manager)** — saved accounts with per-launch switching, rebuilt on a transactional session swap
+- **[Essentials](Essentials)** — favorite games and preference backup
 - **[Spotify Player](Spotify-Player)** — in-game music overlay with skip controls and a Discord presence toggle
 - **[Engine Settings (FastFlags)](Engine-Settings-FastFlags)** — the FastFlag editor, per-account flag sets, and presets
 - **[Mods & Customization](Mods-and-Customization)** — file mods, bootstrapper styles (including the Onyx cutscene), icons, and the game window rebrand
